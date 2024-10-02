@@ -452,7 +452,9 @@ Large set of sequences derived from a single virus species can be efficiently al
 
 At this point, I should mention that some BFDV sequences are in the opposite orientation to our chosen BFDV reference. To address this, run [**this GLUE file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleApplyReverseComplement.glue) which will effectively tell the project which sequences need to be reverse complemented before they are aligned. This will allow us to proceed directly to the alignment step with all sequences in the same orientation. Later in this section, I'll explain how I created the file.
 
-  `run file glue/build/genus/circo/exampleApplyReverseComplement.glue`
+```
+  run file glue/build/genus/circo/exampleApplyReverseComplement.glue`
+```
 
 To create an alignment, first, exit the reference sequence to project level (assuming you are still in this mode path), as follows:
 
@@ -461,7 +463,8 @@ To create an alignment, first, exit the reference sequence to project level (ass
    GLUE> project-mode
    OK
    Mode path: /project/cress
-   GLUE>`
+   GLUE>
+```
 
 Before we perform the alignment construction, we need to first create a **constrained alignment** object and specify which sequences belong in it, as shown here:
 
@@ -472,15 +475,19 @@ Before we perform the alignment construction, we need to first create a **constr
 
   Mode path: /project/cress
   GLUE> alignment AL_BFDV add member --whereClause "source.name = 'ncbi-curated-circo-bfdv'"
-  OK`
+  OK
+```
 
 Now we can construct the alignment. The CRESS-GLUE project contains a [**circovirus-specific configuration file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/modules/build/genus/circoviridae/circo/circovirusCompoundAligner.xml) for GLUE's ['**compoundAligner**'](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/compoundAligner) module.
 
-  `compute alignment AL_BFDV circovirusCompoundAligner`
+```
+   compute alignment AL_BFDV circovirusCompoundAligner
+```
 
 Now let's inspect the resulting alignment. One way is to use the 'show statistics' command. This will produce a table as shown below (note that only the first few table rows are shown here):
 
-  `GLUE> alignment AL_BFDV show statistics
+```
+  GLUE> alignment AL_BFDV show statistics
   +=========================+=====================+============================+=========================+==========+==========+=============+=============+
   |  sequence.source.name   | sequence.sequenceID | referenceNtCoveragePercent | memberNtCoveragePercent | minRefNt | maxRefNt | minMemberNt | maxMemberNt |
   +=========================+=====================+============================+=========================+==========+==========+=============+=============+
@@ -503,7 +510,9 @@ Or alternatively, list alignment members, along with their associated data, like
   | AB182569            | BFDV          | YCC-IN2P                           |
   | AB182570            | BFDV          | RRP-JP11P                          |
   | AB182571            | BFDV          | RRP-JP12P                          |
-  | AB182572            | BFDV          | BTP-SA11P                          |`
+  | AB182572            | BFDV          | BTP-SA11P                          |
+
+```
 
 (only the first few results are shown here)
 
@@ -527,7 +536,8 @@ The alignment can be exported using a [**fastaAlignmentExporter**](http://glue-t
   OK
   Mode path: /project/cress/module/fastaAlignmentExporter
   GLUE> export AL_BFDV -r REF_Circo_BFDV -f v2 -a -e -o v2.aln.fna
-  OK`
+  OK
+```
 
 The entire alignment can be exported, or the reference sequence can be used to export specific alignment sections. In the example shown above I've exported the alignment section corresponding to the v2 gene to a file called 'v2.aln.fna'. The '-e' option tells GLUE to exclude any sequences that have no coverage in the v2 gene.
 
@@ -546,14 +556,16 @@ Now that we have created an alignment of BFDV sequences that is constrained to t
   GLUE> module circoFeaturePresenceRecorder
   OK
   Mode path: /project/cress/module/circoFeaturePresenceRecorder
-  GLUE> record feature-presence AL_BFDV -r -f whole_genome -d`
+  GLUE> record feature-presence AL_BFDV -r -f whole_genome -d
+```
 
 This can also be accomplished by running [**a file containing these commands**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleRecordFeaturePresenceBfdv.glue), as follows:
 
 ```
   Mode path: /project/cress
   GLUE> run file glue/build/genus/circo/exampleRecordFeaturePresenceBfdv.glue
-  OK`
+  OK
+```
 
 ### **7\. Examining genetic variation**.
 
@@ -584,7 +596,8 @@ To examine genetic variation within a protein coding genome features of the BFDV
   | Rep     | 105   | E         | 1          | 0.1059322033898305  |
   | Rep     | 105   | N         | 1          | 0.1059322033898305  |
   | Rep     | 105   | R         | 1          | 0.1059322033898305  |
-  +=========+=======+===========+============+=====================+`
+  +=========+=======+===========+============+=====================+
+```
 
 ### **8\. Reconstructing phylogenetic trees**.
 
@@ -596,7 +609,8 @@ We will use ['**RAxML**'](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3998144/)
 
 ```
   Mode path: /project/cress
-  GLUE> run file glue/build/genus/circo/exampleCreateBfdvPhylogenies.glue`
+  GLUE> run file glue/build/genus/circo/exampleCreateBfdvPhylogenies.glue
+```
 
 Before you attempt this, bear in mind that we are about to build a bootstrapped, maximum likelihood tree for thousands of sequences. On my computer it took over an hour to build trees for both genes.
 
@@ -604,7 +618,8 @@ To midpoint-root the trees, we will use GLUE's module. To apply the module to th
 
 ```
   Mode path: /project/cress
-  GLUE> run file glue/build/genus/circo/exampleRerootPhylogeny.glue`
+  GLUE> run file glue/build/genus/circo/exampleRerootPhylogeny.glue
+```
 
 Note that trees could also be midpoint rooted by importing them into another application that offers this functionality. However, it is often convenient to be able to do this within GLUE.
 
@@ -612,7 +627,8 @@ Export annotations for the trees by running [**this file**](https://github.com/g
 
 ```
   Mode path: /project/cress
-  GLUE> run file glue/build/genus/circo/exampleExportAnnotations.glue`
+  GLUE> run file glue/build/genus/circo/exampleExportAnnotations.glue
+```
 
 The finished trees with annotations can be found [**here**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/trees/virus-level). One way to view these trees is by using Andrew Rambaut's [**FigTree**](https://github.com/rambaut/figtree/releases) program.
 
