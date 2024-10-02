@@ -1,7 +1,5 @@
 ### **ECV reference sequences and data**
 
-* * * * *
-
 We constructed reference sequences for using alignments of ECV sequences derived from the same initial germline colonisation event - i.e. orthologous elements in distinct species, and paralogous elements that have arisen via intragenomic duplication of ECV sequences.
 
 Reference sequence data in tabular format can be found at the following links:
