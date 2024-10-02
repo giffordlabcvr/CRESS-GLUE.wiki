@@ -14,20 +14,6 @@ The viral sequence data in this project have been organised into the following s
 
 [XML-formatted files](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/sources/ncbi-refseqs) are downloaded directly from [NCBI](https://www.ncbi.nlm.nih.gov/genbank/) and are uniquely identified within this project by their [GenBank accession numbers](https://www.ncbi.nlm.nih.gov/Sequin/acc.html).
 
-### **Project-specific schema extensions**
-
-* * * * *
-
-
-### **Multiple sequence alignments**
-
-* * * * *
-
-Multiple sequence alignment constructed in this study are linked together using GLUE's 'alignment tree' data structure. Alignments in the project include:
-
-1.  A single '[**root**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/alignments/root/cress-root.fna)' alignment constructed to represent proposed homologies between representative members of major CRESS virus lineages
-2.  '[**genus-level**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/alignments/internal/)' alignments constructed to represent proposed homologies between the genomes of representative members of specific CRESS virus genera.
-3.  '[**Tip**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/alignments/tip)' alignments in which all taxa are derived from a single virus species.
 
 ### **Phylogenetic trees**
 
