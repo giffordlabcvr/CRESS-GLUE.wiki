@@ -20,7 +20,7 @@ Importantly, once time calibrations have been established, a far richer range of
 
 In some cases, studies of paleoviruses can go a step further - EVE sequences can be used to guide the reconstitution of functional nucleic acids and proteins via gene synthesis, so that their biological properties may be empirically investigated. This in turn, can greatly expand the scope of comparative/theoretical approaches in paleovirology.
 
-![Circovirus host species](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/ecv-midlevel.jpg)
+![Circovirus host species](./images/ecv-midlevel.jpg)
 
 > Some more of the species in which we identified EVEs derived from CRESS DNA viruses, left to right: inshore hagfish (*Eptatretus burgeri*), Ryukyu mouse (*Mus caroli*), dust mites (*Tropilaelaps mercedesae*), *Pseudomyrmex* ants.
 
@@ -55,12 +55,3 @@ Multiple sequence alignment constructed in this study are linked together using 
 3.  '[**Tip**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/alignments/tip)' alignments in which all taxa are derived from a single ECV lineage.
 
 
-### **Paleovirus-specific schema extensions**
-
-* * * * *
-
-The paleovirus component of CRESS-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) to allow the capture of EVE-specific data. These schema extensions are defined in [**this file**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/blob/master/glue/core/cressSchemaExtensionsPaleovirus.glue) and comprise two additional tables: '**locus_data**' and '**refcon_data'**. Both tables are linked to the main '**sequence**' table via the 'sequenceID' field.
-
-The '**locus_data**' table contains information pertaining to individual EVE sequences: e.g. species in which they occur, genome assembly version, genomic location(i.e. scaffold, location coordinates, and orientation).
-
-The '**refcon_data**' table contains information pertaining to our ECV reference sequences, which we have constructed in an effort to reconstruct, as closely as possible, the sequences of the progenitor viruses that gave rise to EVEs.
