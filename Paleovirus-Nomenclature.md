@@ -1,7 +1,3 @@
-### **Nomenclature for ECVs**
-
-* * * * *
-
 We have applied a systematic approach to naming ECV, following a convention developed for [**endogenous retroviruses (ERVs)**](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1). Each element was assigned a unique identifier (ID) constructed from a defined set of components.
 
 ![ECV Nomenclature](./images/ecv-nomenclature.png)
