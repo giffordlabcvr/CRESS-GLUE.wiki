@@ -21,6 +21,7 @@
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
 5. **[Alignments](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/CRESS%E2%80%90GLUE-Alignment-Tree)**
+6. **[[Phylogenies]]**
 
 ## Paleovirus Project
 
