@@ -54,19 +54,6 @@ Multiple sequence alignment constructed in this study are linked together using 
 2.  '[**Genus-level**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/alignments/internal)' alignments for each CRESS DNA virus family. These alignments have been constructed to represent homologies between the genomes of representative members of specific CRESS virus genera and ECV reference sequences.
 3.  '[**Tip**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/alignments/tip)' alignments in which all taxa are derived from a single ECV lineage.
 
-### **Phylogenetic trees**
-
-* * * * *
-
-We used GLUE to implement an automated process for deriving midpoint rooted, annotated trees from the alignments included in our project.
-
-Trees were constructed at distinct taxonomic levels:
-
-1.  Recursively populated [**root**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/trees/phylum-root) phylogeny (Rep)
-2.  [**Genus-level**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/trees/genus-level-with-eves/) phylogenies
-3.  [**ECV lineage-level**](https://github.com/giffordlabcvr/CRESS-GLUE-EVE/tree/master/trees/eve-orthologs/) phylogenies
-
-
 
 ### **Paleovirus-specific schema extensions**
 
