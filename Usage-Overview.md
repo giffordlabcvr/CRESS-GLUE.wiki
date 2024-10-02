@@ -46,7 +46,8 @@ This 'eSearchTerm' is a standard [**NCBI entrez text query**](https://www.ncbi.n
 
 To use the module, first initiate GLUE on the command line as follows:
 
-  `MyComputer:CRESS-GLUE rob$ gluetools.sh
+```
+  MyComputer:CRESS-GLUE rob$ gluetools.sh
   GLUE Version 1.1.103
   Copyright (C) 2015-2020 The University of Glasgow
   This program comes with ABSOLUTELY NO WARRANTY. This is free software, and you
@@ -54,44 +55,55 @@ To use the module, first initiate GLUE on the command line as follows:
   GNU Affero General Public License v3: http://www.gnu.org/licenses/
 
   Mode path: /
-  GLUE>`
+  GLUE>
+
+```
 
 Notice from the first line that I'm in the 'CRESS-GLUE' directory when I initiate GLUE. This means that, by default, it will be my 'working directory' - i.e. when I reference a file from the GLUE console, I'll need to do so **relative to this directory**.
 
 Next, navigate to the 'cress' project as shown here:
 
-  `GLUE> project cress
+```
+  GLUE> project cress
   OK
-  Mode path: /project/cress/`
+  Mode path: /project/cress/
+```
 
 Now create the module using it's [**configuration file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/modules/build/genus/circoviridae/circo/circoNcbiImporterBfdv.xml) (which is contained in the CRESS-GLUE project) as shown here:
 
-  `Mode path: /project/cress/
+```
+  Mode path: /project/cress/
   GLUE> create module -f modules/build/genus/circoviridae/circo/circoviridaeNcbiImporterBfdv.xml
   OK
-  (1 Module created)`
+  (1 Module created)
 
 To run the module, execute the following command in the GLUE shell:
 
-  `Mode path: /project/cress/
-  GLUE> module circoviridaeNcbiImporterBfdv import`
+```
+  Mode path: /project/cress/
+  GLUE> module circoviridaeNcbiImporterBfdv import
+```
 
 When I ran this command on the 1st December 2020, I obtained the following output:
 
-  `ncbiImporterSummaryResult
+```
+  ncbiImporterSummaryResult
   totalMatching: 1250
   present: 0
   surplus: 0
   missing: 1250
   deleted: 0
   downloaded: 1250`
+```
 
 Since the GenBank database is continually expanding, you may find that you obtain more sequences than this when running the same command at a later date.
 
 Now export the sequences to a 'source' directory as follows.
 
-   `Mode path: /project/cress
-   GLUE> export source ncbi-curated-circo-bfdv -p sources/`
+```
+  Mode path: /project/cress
+  GLUE> export source ncbi-curated-circo-bfdv -p sources/
+```
 
 The [**sequences**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/sources/genus/circoviridae/ncbi-curated-circo-bfdv) should now be in your local copy of the CRESS-GLUE project (under 'sources/ncbi-curated-circo'). However, they are in GenBank's native XML format - not particularly convenient for human use - so how do we get our hands on the **FASTA** versions of these sequences?
 
@@ -99,14 +111,17 @@ GLUE has been designed to provide as much flexibility as possible with respect t
 
 As with many of GLUE's core module types, a version with a default configuration can be created on the GLUE command line using the '-t' (template) option:
 
-   `Mode path: /project/cress
+```
+  Mode path: /project/cress
    GLUE> create module -t fastaExporter
    OK
-   (1 Module created)`
+   (1 Module created)
+```
 
 Now lets use this module to export the sequences in the 'ncbi-curated-circo-bfdv' source. Heres my first attempt:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> module fastaExporter export -w "source.name = 'ncbi-curated-circo-bfdv'"
   Error: Usage error
   Usage: export (-w <whereClause> | -a) [-o <offset> -b <batchSize>] [-y <lineFeedStyle>]
@@ -121,20 +136,25 @@ Now lets use this module to export the sequences in the 'ncbi-curated-circo-bfdv
 	-a, --allSequences                                   Export all project sequences
 	-r, --suppressReverseComplement                      Suppress reverse complement
 	-t, --suppressRotation                               Suppress rotation
-	-p, --preview`
+	-p, --preview
+```
 
 Oops - something went wrong! - the module needs another argument.
 
 Note that the **error message** prompts with the correct usage of the module, and an explanation of the options. In this case, I forgot to tell GLUE what to do with the sequences. They can be previewed in the console, or exported to a file. Run the module as follows to export the sequences to a file named 'bfdv.fna':
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> module fastaExporter export -w "source.name = 'ncbi-curated-circo-bfdv'" -f bfdv.fna
-  OK`
+  OK
+```
 
 You can check how to use any of the commands associated with a GLUEs module by using the 'help' option.
 
-  `Mode path: /project/cress
-  GLUE> module fastaExporter help export`
+```
+  Mode path: /project/cress
+  GLUE> module fastaExporter help export
+```
 
 ![Parrots](./images/parrots-midlevel2.jpg)
 
@@ -144,12 +164,15 @@ You can check how to use any of the commands associated with a GLUEs module by u
 
 Now that we've downloaded a set of BFDV sequences, we can incorporate them into the CRESS-GLUE project. Load the sequences as follows:
 
-  `Mode path: /project/cress
-  GLUE> import source sources/ncbi-curated-circo-bfdv/`
+```
+  Mode path: /project/cress
+  GLUE> import source sources/ncbi-curated-circo-bfdv/
+```
 
 Once loaded, the sequences can be viewed in the project using the 'list sequence' command:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> list sequence sequenceID source.name family genus -w "source.name = 'ncbi-curated-circo-bfdv'"
   +============+=========================+=========+=========+
   | sequenceID |       source.name       | family  |  genus  |
@@ -158,7 +181,8 @@ Once loaded, the sequences can be viewed in the project using the 'list sequence
   | AB182569   | ncbi-curated-circo-bfdv |    -    |    -    |
   | AB182570   | ncbi-curated-circo-bfdv |    -    |    -    |
   | AB182571   | ncbi-curated-circo-bfdv |    -    |    -    |
-  | AB182572   | ncbi-curated-circo-bfdv |    -    |    -    |`
+  | AB182572   | ncbi-curated-circo-bfdv |    -    |    -    |
+```
 
 Only the first few rows of the result table are shown here - note that the **family** and **genus** fields are empty, reflecting the fact that we have yet to link these sequences to their associated '**side-data**'. In CRESS-GLUE, sequence-associated side-data includes (i) taxonomic data and (ii) isolate-specific information, for each sequence.
 
@@ -168,12 +192,14 @@ All BFDV sequences have identical taxonomic information down to species level. A
 
 Run the script as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> run script glue/build/genus/circo/exampleLoadSequenceDataBfdv.js`
 
 Inspect data in the sequence table via the command line:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> list sequence sequenceID name full_name family genus clade
   +============+===============+================+==================+==============+
   | sequenceID |     name      |     family     |      genus       |    clade     |
@@ -182,21 +208,27 @@ Inspect data in the sequence table via the command line:
   | AB182569   | BFDV          | Circoviridae   | Circovirus       | Avian-1      |
   | AB182570   | BFDV          | Circoviridae   | Circovirus       | Avian-1      |
   | AB182571   | BFDV          | Circoviridae   | Circovirus       | Avian-1      |
-  | AB182572   | BFDV          | Circoviridae   | Circovirus       | Avian-1      |`
+  | AB182572   | BFDV          | Circoviridae   | Circovirus       | Avian-1      |
+```
 
 Next, we will extract BFDV isolate information from GenBank files. First, we need to link each new BFDV sequence to the 'isolate table'. To do this, we'll use [**this script**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleLoadSequenceDataBfdv.js).
 
- `Mode path: /project/cress
- GLUE> run script glue/build/genus/circo/exampleLoadIsolateDataBfdv.js`
+```
+ Mode path: /project/cress
+ GLUE> run script glue/build/genus/circo/exampleLoadIsolateDataBfdv.js
+```
 
 GLUE's **genbankPopulator** module can be used to extract sequence and isolate information from GenBank files. We can use this module to search for for *host species*, *time and place of isolation*, and *isolate* data in the "notes" section of the GenBank XML.
 
- `Mode path: /project/cress
+```
+ Mode path: /project/cress
  GLUE> module genbankPopulator populate`
+```
 
 Inspect data in the isolate table via the command line. In the example below a [**'where clause'**](https://www.w3schools.com/sql/sql_where.asp) is used to limit the query to Japanese isolates only:
 
- `Mode path: /project/cress
+```
+ Mode path: /project/cress
  GLUE> list custom-table-row isolate id isolate_id country -w "country = 'Japan'"
  +==========+============+=========+
  |    id    |  isolate   | country |
@@ -206,6 +238,7 @@ Inspect data in the isolate table via the command line. In the example below a [
  | AB277728 | AGP-SA1P-3 | Japan   |
  | AB277729 | AGP-SA1P-4 | Japan   |
  | AB277730 | AGP-SA1P-5 | Japan   |`
+```
 
 Executing the query above without a where clause will show that not every sequence has complete information for each field in the isolate table. This is because typically, some GenBank entries for any given virus lack this information.
 
@@ -223,7 +256,8 @@ It's often possible to fill in missing values via reference to an associated man
 
 First, let's export the existing isolate table data for sequence in our source. This is a three step process:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> console set cmd-output-file-format tab
   OK
 
@@ -232,13 +266,15 @@ First, let's export the existing isolate table data for sequence in our source. 
   OK
   Mode path: /project/cress
   GLUE> list sequence sequenceID isolate.isolate_id isolate.country isolate.host_sci_name isolate.collection_year -w "source.name = 'ncbi-curated-circo-bfdv'"
-  OK`
+  OK
+```
 
 Data will be displayed in the console, and also exported to the file 'bfdv-data.tsv'.
 
 Take a look at the first few rows of data:
 
-  `+============+========================+========================+=========================+
+```
+  +============+========================+========================+=========================+
   | sequenceID |   isolate.isolate_id   |    isolate.country     |  isolate.host_sci_name  |
   +============+========================+========================+=========================+
   | AB182568   |YCC-IN1P                |-                       |-                        |
@@ -247,7 +283,8 @@ Take a look at the first few rows of data:
   | AB182571   |RRP-JP12P               |-                       |-                        |
   | AB182572   |BTP-SA11P               |-                       |-                        |
   | AB182573   |RL-JP1P                 |-                       |-                        |
-  | AB277726   |AGP-SA1P-1              |Japan                   |Psittacus erithacus      |`
+  | AB277726   |AGP-SA1P-1              |Japan                   |Psittacus erithacus      |
+```
 
 The first five sequences, which are all from the same study (based on the sequential sequence accession numbers), do have isolate IDs, but are missing country of isolation and host species information.
 
@@ -263,7 +300,8 @@ The updated columns are for recording any changes in the data, if no change is m
 
 Once the edits have been made, use this [**this script**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleImportBfdvCorrectedSideData.js) to apply the changes in CRESS-GLUE. The updated information can now be viewed, as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> list sequence sequenceID isolate.isolate_id isolate.country isolate.host_sci_name -w "source.name = 'ncbi-curated-circo-bfdv'"
   +============+=============================+=============================+=============================+
   | sequenceID |     isolate.isolate_id      |       isolate.country       |    isolate.host_sci_name    |
@@ -274,7 +312,8 @@ Once the edits have been made, use this [**this script**](https://github.com/gif
   | AB182571   |RRP-JP12P                    |Japan                        |Psittacula krameri           |
   | AB182572   |BTP-SA11P                    |South Africa                 |Aratinga pertinax            |
   | AB182573   |RL-JP1P                      |Japan                        |Eos bornea                   |
-  | AB277726   |AGP-SA1P-1                   |Japan                        |Psittacus erithacus erithacus|`
+  | AB277726   |AGP-SA1P-1                   |Japan                        |Psittacus erithacus erithacus|
+```
 
 ### **4\. Refining the BFDV reference sequence**.
 
@@ -286,7 +325,8 @@ However, in a project focussed specifically on BFDV, we may want to annotate the
 
 Let's examine how we can modify the existing BFDV reference sequence. First, let's have a look at the reference sequences in the cress project. On way to do this is to use the [**tab complete**](https://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/) function of the console to reveal the full list of reference sequences, by first typing 'reference (or just the first few letters of this word), and then pressing the 'tab' key, as shown here:
 
- `Mode path: /project/cress
+```
+ Mode path: /project/cress
  GLUE> reference REF_
  REF_Begomo_EACMKV              REF_CRESS1_MASTER_AHEaCV-13    REF_CRESS2_MASTER_Po-41
  REF_Circo_BFDV                 REF_Circo_BarbCV               REF_Circo_CaCV
@@ -296,11 +336,13 @@ Let's examine how we can modify the existing BFDV reference sequence. First, let
  REF_Circo_RaCV                 REF_Circo_SgCV                 REF_Circo_StCV
  REF_Circo_SvCV                 REF_Circo_SwCV                 REF_Circo_TbCV
  REF_Circo_ZfCV                 REF_Cyclo_MASTER_HuACyV-1      REF_Porprismaco_MASTER_CBSV
- REF_Redondo_MASTER_HLVV`
+ REF_Redondo_MASTER_HLVV
+```
 
 As expected, we see the master references of the core project, plus the references associated with the *Circovirus* extension. To investigate further, navigate to the **BFDV reference sequence** and list all the features that are presently associated with this reference, as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> reference REF_Circo_BFDV
   OK
   Mode path: /project/cress/reference/REF_Circo_BFDV
@@ -312,13 +354,15 @@ As expected, we see the master references of the core project, plus the referenc
   | REF_Circo_BFDV         | Rep          |
   | REF_Circo_BFDV         | Cap          |
   +========================+==============+
-  FeatureLocations found: 4`
+  FeatureLocations found: 4
+```
 
 The reference has the locations of major genome features mapped - specifically the *rep* and *cap* genes. Inspecting the [**BFDV GenBank entry**](https://www.ncbi.nlm.nih.gov/nuccore/NC_001944) shows that includes annotation for an additional, hypothetical open reading frame (ORF) called "V2".
 
 Let's modify the existing BFDV reference ssequence to include V2. First, lets examine all of the features defined in the entire CRESS-GLUE project.
 
-  `GLUE> project-mode
+```
+  GLUE> project-mode
   OK
   Mode path: /project/cress
   GLUE> list feature
@@ -341,11 +385,13 @@ Let's modify the existing BFDV reference ssequence to include V2. First, lets ex
   | 5UTR         | whole_genome | 5' UTR                            |
   | 3UTR         | whole_genome | 5' 3TR                            |
   +==============+==============+===================================+
-  Features found: 15`
+  Features found: 15
+```
 
 First let's create a protein-coding genome feature called V2, as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> create feature v2 "v2 gene"
   OK
   (1 Feature created)
@@ -355,27 +401,34 @@ First let's create a protein-coding genome feature called V2, as follows:
 
   Mode path: /project/cress/
   GLUE> feature v2 set metatag OWN_CODON_NUMBERING true
-  OK`
+  OK
+```
 
 Now lets associate this feature with a location in the BFDV genome. The first step is to create the feature location in the BFDV reference sequence:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> reference REF_Circo_BFDV add feature-location v2
   OK
-  (1 FeatureLocation created)`
+  (1 FeatureLocation created)
+```
 
 Now we need to associate the feature location with the appropriate region of the BFDV genome, as follows:
 
-  `GLUE> reference REF_Circo_BFDV feature-location v2 add segment 550 1026
+```
+  GLUE> reference REF_Circo_BFDV feature-location v2 add segment 550 1026
   OK
-  (1 FeatureSegment created)`
+  (1 FeatureSegment created)
+```
 
 The coordinates (550-1026) are derived from the GenBank entry for our BFDV reference sequence.
 
 As always, the same result can be accomplished by running a [**file that contains the GLUE commands**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleSetFeatureLocationsBfdv.glue), as follows:
 
-  `Mode path: /project/cress
-  GLUE> run file glue/build/genus/circo/exampleSetFeatureLocationsBfdv.glue`
+```
+  Mode path: /project/cress
+  GLUE> run file glue/build/genus/circo/exampleSetFeatureLocationsBfdv.glue
+```
 
 By adding this feature to the BFDV we have essentially given CRESS-GLUE 'knowledge' of this genome feature - meaning that we will now be able to reference it when we are working with the BFDV sequences in GLUE.
 
@@ -401,7 +454,8 @@ At this point, I should mention that some BFDV sequences are in the opposite ori
 
 To create an alignment, first, exit the reference sequence to project level (assuming you are still in this mode path), as follows:
 
-   `Mode path: /project/cress/reference/REF_Circo_BFDV
+ ```
+  Mode path: /project/cress/reference/REF_Circo_BFDV
    GLUE> project-mode
    OK
    Mode path: /project/cress
@@ -409,7 +463,8 @@ To create an alignment, first, exit the reference sequence to project level (ass
 
 Before we perform the alignment construction, we need to first create a **constrained alignment** object and specify which sequences belong in it, as shown here:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> create alignment AL_BFDV -r REF_Circo_BFDV
   OK
 
@@ -460,7 +515,8 @@ Additionally, since (i) the orientation of viral sequences is usually consistent
 
 The alignment can be exported using a [**fastaAlignmentExporter**](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/fastaAlignmentExporter) module, as shown here:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> create module -t fastaAlignmentExporter
   OK
   (1 Module created)
@@ -479,7 +535,8 @@ The entire alignment can be exported, or the reference sequence can be used to e
 
 Now that we have created an alignment of BFDV sequences that is constrained to the BFDV reference sequence, we can use this alignment in combination with GLUE's ['**featurePresenceRecorder**'](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/featurePresenceRecorder) module to examine feature coverage within individual BFDV sequences.
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> create module -f modules/build/genus/circoviridae/circo/circoFeaturePresenceRecorder.xml
   OK
   (1 Module created)
@@ -491,7 +548,8 @@ Now that we have created an alignment of BFDV sequences that is constrained to t
 
 This can also be accomplished by running [**a file containing these commands**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleRecordFeaturePresenceBfdv.glue), as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> run file glue/build/genus/circo/exampleRecordFeaturePresenceBfdv.glue
   OK`
 
@@ -501,7 +559,8 @@ This can also be accomplished by running [**a file containing these commands**](
 
 To examine genetic variation within a protein coding genome features of the BFDV genome, we can use our constrained alignment of BFDV sequences, and GLUE's 'amino acid frequency' command. The command produces a table report of amino acid variation within coding features, as in the following example:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> alignment AL_BFDV amino-acid frequency -r REF_Circo_BFDV -f Rep -l 100 105
   +=========+=======+===========+============+=====================+
   | feature | codon | aminoAcid | numMembers |     pctMembers      |
@@ -533,21 +592,24 @@ In the final step in this tutorial, we will use the data we have collated in thi
 
 We will use ['**RAxML**'](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3998144/) to construct trees, via GLUE's ['**raxmlPhylogenyGenerator**'](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/raxmlPhylogenyGenerator) module. The entire sequence of commands for creating both trees can be found in [**this file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleCreateBfdvPhylogenies.glue), which is in the CRESS-GLUE repo. Run this file as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> run file glue/build/genus/circo/exampleCreateBfdvPhylogenies.glue`
 
 Before you attempt this, bear in mind that we are about to build a bootstrapped, maximum likelihood tree for thousands of sequences. On my computer it took over an hour to build trees for both genes.
 
 To midpoint-root the trees, we will use GLUE's module. To apply the module to the two trees we've constructed, run [**this file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleRerootPhylogeny.glue) as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> run file glue/build/genus/circo/exampleRerootPhylogeny.glue`
 
 Note that trees could also be midpoint rooted by importing them into another application that offers this functionality. However, it is often convenient to be able to do this within GLUE.
 
 Export annotations for the trees by running [**this file**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/example/exampleExportAnnotations.glue), as follows:
 
-  `Mode path: /project/cress
+```
+  Mode path: /project/cress
   GLUE> run file glue/build/genus/circo/exampleExportAnnotations.glue`
 
 The finished trees with annotations can be found [**here**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/trees/virus-level). One way to view these trees is by using Andrew Rambaut's [**FigTree**](https://github.com/rambaut/figtree/releases) program.
