@@ -6,11 +6,6 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, CRESS-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-![CRESS DNA virus phylogeny](./images/cress-glue-header.jpg)
-
-> The figure above, taken from a report by [**Krupovic *et al.* (2020)**](https://jvi.asm.org/content/94/12/e00582-20), shows an [**unrooted phylogenetic tree**](https://evolution-outreach.biomedcentral.com/articles/10.1007/s12052-010-0273-6) of the ***Cressdnaviricota***, based on alignment of [**Rep**](https://www.uniprot.org/uniprot/Q8BB16) proteins.
-
-
 ### Key Features
 
 1.  **Comprehensive Genomic Database**: CRESS-GLUE integrates a curated collection of CRESS DNA virus genome sequences from various species, providing a robust foundation for comparative genomics research.
