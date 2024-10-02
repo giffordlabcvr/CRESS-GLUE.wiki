@@ -76,6 +76,7 @@ Now create the module using it's [**configuration file**](https://github.com/gif
   GLUE> create module -f modules/build/genus/circoviridae/circo/circoviridaeNcbiImporterBfdv.xml
   OK
   (1 Module created)
+```
 
 To run the module, execute the following command in the GLUE shell:
 
@@ -105,7 +106,8 @@ Now export the sequences to a 'source' directory as follows.
   GLUE> export source ncbi-curated-circo-bfdv -p sources/
 ```
 
-The [**sequences**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/sources/genus/circoviridae/ncbi-curated-circo-bfdv) should now be in your local copy of the CRESS-GLUE project (under 'sources/ncbi-curated-circo'). However, they are in GenBank's native XML format - not particularly convenient for human use - so how do we get our hands on the **FASTA** versions of these sequences?
+The [**sequences**](https://github.com/giffordlabcvr/CRESS-GLUE/tree/master/sources/genus/circoviridae/ncbi-curated-circo-bfdv) should now be in your local copy of the CRESS-GLUE project (under 'sources/ncbi-curated-circo').
+However, they are in GenBank's native XML format - not particularly convenient for human use - so how do we get our hands on the **FASTA** versions of these sequences?
 
 GLUE has been designed to provide as much flexibility as possible with respect to data-formatting. To export FASTA-formatted sequences from GLUE, use a ['**fastaExporter**'](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/fastaExporter) module.
 
