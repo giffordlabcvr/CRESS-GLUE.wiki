@@ -1,27 +1,29 @@
+### Overview
+
 **CRESS-GLUE-EVE** extends CRESS-GLUE's schema with custom tables for capturing EVE-specific data.
 
 Schema extensions are defined in [this project build file](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/main/glue/build/eve/ehbvSchemaExtensions.glue).
 
 The project-specific extensions comprise two **custom tables**:
 
-1. **locus_data**: contains EVE locus information: e.g. species, assembly, scaffold, location coordinates.
+1. **`locus_data`**: contains EVE locus information: e.g. species, assembly, scaffold, location coordinates.
 
-2. **refcon_data**: contains summary information for individual EVE insertions. It refers to the reference sequences constructed to represent each insertion, which reflect our best efforts to reconstruct progenitor virus sequences as they might have looked when they initially integrated into the germline of ancestral species.
+2. **`refcon_data`**: contains summary information for individual EVE insertions. It refers to the reference sequences constructed to represent each insertion, which reflect our best efforts to reconstruct progenitor virus sequences as they might have looked when they initially integrated into the germline of ancestral species.
 
-Both these custom tables are linked to the main 'sequence' table via the 'sequenceID' field.
+Both these custom tables are linked to the main `sequence` table via the 'sequenceID' field.
 
-### Sequence table extensions
+### Extensions to `sequence` Table
 
-The **sequence** table of GLUE's core schema was extended to include the following additional fields:
+The `sequence` table of GLUE's core schema was extended to include the following additional fields:
 
 | Parameter            | Type      | Definition                                      |
 |----------------------|-----------|-------------------------------------------------|
 | *refcon_data*        | LINK      | Link to the refcon_data table containing summary information about individual eHBV insertions |
 | *locus_data*         | LINK      | Link to the locus_data table containing eHBV locus-specific information               |
 
-### Refcon Data table
+### Fields included in `refcon_data` Table 
 
-A custom table was defined to capture reference/consensus sequence-associated information, as follows:
+A custom table was defined to capture eHBV reference and consensus sequence-associated information, as follows:
 
 | Parameter                  | Type      | Definition                                      |
 |----------------------------|-----------|-------------------------------------------------|
@@ -35,7 +37,7 @@ A custom table was defined to capture reference/consensus sequence-associated in
 
 ### Locus Data table
 
-A custom table was defined to capture EFV locus-associated information, as follows:
+A custom table was defined to capture eHBV locus-associated information, as follows:
 
 | Parameter                  | Type      | Definition                                      |
 |----------------------------|-----------|-------------------------------------------------|
@@ -55,5 +57,3 @@ A custom table was defined to capture EFV locus-associated information, as follo
 | *host_order*               | VARCHAR   | Taxonomic order of the host                     |
 | *host_family*              | VARCHAR   | Taxonomic family of the host                    |
 | *host_genus*               | VARCHAR   | Taxonomic genus of the host                     |
-
-
