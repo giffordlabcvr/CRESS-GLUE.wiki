@@ -496,10 +496,12 @@ Now let's inspect the resulting alignment. One way is to use the 'show statistic
   | ncbi-curated-circo-bfdv | AB182570            | 22.37832413447065          | 99.77628635346755       | 1400     | 1845     | 1           | 446         |
   | ncbi-curated-circo-bfdv | AB182571            | 22.37832413447065          | 99.77628635346755       | 1400     | 1845     | 1           | 446         |
   | ncbi-curated-circo-bfdv | AB182572            | 22.37832413447065          | 99.77628635346755       | 1400     | 1845     | 1           | 446         |`
+```
 
 Or alternatively, list alignment members, along with their associated data, like this:
 
-  `GLUE> alignment AL_BFDV
+```
+  GLUE> alignment AL_BFDV
   OK
   Mode path: /project/cress/alignment/AL_BFDV
   GLUE> list member sequence.sequenceID sequence.name sequence.isolate.isolate_id
