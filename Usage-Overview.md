@@ -195,6 +195,7 @@ Run the script as follows:
 ```
   Mode path: /project/cress
   GLUE> run script glue/build/genus/circo/exampleLoadSequenceDataBfdv.js`
+```
 
 Inspect data in the sequence table via the command line:
 
