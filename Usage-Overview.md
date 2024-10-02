@@ -22,7 +22,7 @@ If you've already committed to using GLUE, you may find it useful to also explor
 
 * * * * *
 
-![Parrots](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/parrots-header.jpg)
+![Parrots](./images/parrots-header.jpg)
 
 > Left to right: the African Grey (*Psittacus erithacus*); blue-and-yellow macaw (*Ara ararauna*); scarlet macaw (*Ara macao*); budgerigar (*Melopsittacus undulatus*).
 
@@ -136,7 +136,7 @@ You can check how to use any of the commands associated with a GLUEs module by u
   `Mode path: /project/cress
   GLUE> module fastaExporter help export`
 
-![Parrots](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/parrots-midlevel2.jpg)
+![Parrots](./images/parrots-midlevel2.jpg)
 
 ### **2\. Importing BFDV sequences and metadata from GenBank files**.
 
@@ -209,7 +209,7 @@ Inspect data in the isolate table via the command line. In the example below a [
 
 Executing the query above without a where clause will show that not every sequence has complete information for each field in the isolate table. This is because typically, some GenBank entries for any given virus lack this information.
 
-![Parrots](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/parrots-midlevel3.jpg)
+![Parrots](./images/parrots-midlevel3.jpg)
 
 ### **3\. Filtering data to obtain a valid analysis data set**.
 
@@ -381,7 +381,7 @@ By adding this feature to the BFDV we have essentially given CRESS-GLUE 'knowled
 
 For example, we can export a v2 alignment partition, or use the alignment within GLUE to examing protein-level variation in the v2 gene. First, however, we will need to create an alignment, which is our next step.
 
-![Parrots](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/parrots-midlevel1.jpg)
+![Parrots](./images/parrots-midlevel1.jpg)
 
 > Left to right: palm cockatoo (*Probosciger aterrimuss*); rainbow lorikeet (*Trichoglossus moluccanus*); budgerigar (*Melopsittacus undulatus*); kakapo (*Strigops habroptilus*).
 
@@ -579,4 +579,4 @@ Singer JB, Thomson EC, McLauchlan J, Hughes J, and RJ Gifford **(2018)**\
 GLUE: A flexible software system for virus sequence data.\
 *BMC Bioinformatics* [[view]](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-018-2459-9)
 
-[![Curious parrot](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/parrots-footer.jpg)](https://www.nationalgeographic.com/animals/birds/group/parrots/)
+[![Curious parrot](./images/parrots-footer.jpg)](https://www.nationalgeographic.com/animals/birds/group/parrots/)
