@@ -1,8 +1,8 @@
 ### **CRESS DNA virus project overview**
 
-* * * * *
 
-![Species with endogenous circoviruses](file:///Users/robertgifford/CRESS-GLUE/website/assets/images/circovirus-header.jpg)
+
+![Species with endogenous circoviruses](./images/circovirus-header.jpg)
 
 > Farmed/domesticated species that are afflicted by pathogenic circoviruses: left to right: anseriforme birds (ducks & geese), pigs (family *Sulidae*), domestic dogs (*Canis familiaris*), domestic pigeons (*Columba livia domestica*).
 
@@ -51,3 +51,6 @@ Trees were constructed at distinct taxonomic levels:
 2.  Rep [nucleotide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-rep.fna)
 3.  Cap [polypeptide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-cap.faa)
 4.  Cap [nucleotide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-cap.fna)
+
+
+* * * * *
