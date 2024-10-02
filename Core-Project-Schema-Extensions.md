@@ -1,0 +1,3 @@
+CRESS-GLUE extends GLUE's [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) through the incorporation of a number of additional fields in the sequence table (see [**here**](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/glue/core/cressSchemaExtensions.glue)).
+
+Note that CRESS-GLUE also extends the GLUE [**core schema**](http://glue-tools.cvr.gla.ac.uk/#/coreSchema) with an additional table: 'isolate'. This table is linked to the main 'sequence' table via the 'sequenceID' field, and contains isolate-specific information (e.g. species sampled, date and location of sample).
