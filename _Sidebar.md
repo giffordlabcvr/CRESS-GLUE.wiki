@@ -14,7 +14,7 @@
 4. **[[Scripting Layer]]**
 
 
-## CRESS DNA VIrus Core Project
+## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Schema-Extensions)**
