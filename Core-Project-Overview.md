@@ -1,5 +1,4 @@
-
-This is **CRESS-GLUE**, an open access [**GLUE**](http://glue-tools.cvr.gla.ac.uk/) project designed to support comparative genomic and evolutionary analysis of circular Rep-encoding single-stranded DNA ([**CRESS DNA**](https://www.sciencedirect.com/science/article/pii/S0065352718300575)) viruses (phylum [***Cressdnaviricota***)](https://jvi.asm.org/content/94/12/e00582-20).
+The core project aims to provide a robust foundation for comparative genomic and evolutionary analysis of [**CRESS DNA**](https://www.sciencedirect.com/science/article/pii/S0065352718300575) viruses (phylum [***Cressdnaviricota***)](https://jvi.asm.org/content/94/12/e00582-20).
 
 ![CRESS DNA virus phylogeny](./images/cress-glue-header.jpg)
 
