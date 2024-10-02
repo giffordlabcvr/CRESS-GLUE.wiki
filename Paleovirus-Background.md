@@ -6,7 +6,7 @@ These web pages provide a description of CRESS-GLUE-EVE, an extension to CRESS-G
 
 Sequences derived from CRESS DNA viruses commonly occur in metazoan genomes. These **endogenous cress virus (ECV)** provide unique information about the evolution and biology of the ***Cressdnaviricota***, being similar in some ways to '**viral fossils**'. ECV sequences have revealed a wealth of new information about CRESS DNA virus evolution. **CRESS-GLUE** represents and organises the fossil record of CRESS DNA viruses.
 
-![Species with endogenous CRESS DNA viruses](file:///images/ecv-header.jpg)
+![Species with endogenous CRESS DNA viruses](./images/ecv-header.jpg)
 
 > Some of the species in which we identified EVEs that are derived from **CRESS DNA viruses**, left to right: icefish (*Chaenocephalus aceratus*), wels catfish CRESS DNA virus (*Siluris glanis*), black & white tegu (*Salvator merianae*), Sunda flying lemur (*Galeopterus variegatus*).
 
