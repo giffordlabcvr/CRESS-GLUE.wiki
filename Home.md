@@ -23,9 +23,3 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 
 
-**CRESS-GLUE** contains CRESS feature definitions, alignments, and reference sequences for all CRESS virus species.
-
-This **CRESS-GLUE**  project can be extended with additional layers, openly available via GitHub, including:
-
-  - **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**: extends CRESS-GLUE through the incorporation of CRESS DNA virus-derived **endogenous viral elements (EVEs)**.
-
