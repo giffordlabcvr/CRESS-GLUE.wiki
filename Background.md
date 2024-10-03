@@ -6,7 +6,7 @@ CRESS DNA viruses are **non-enveloped** with an **icosahedral capsid**. They hav
 
 ![Species with endogenous circoviruses](./images/circovirus-header.jpg)
 
-> Farmed/domesticated species that are afflicted by pathogenic circoviruses: left to right: anseriforme birds (ducks & geese), pigs (family *Sulidae*), domestic dogs (*Canis familiaris*), domestic pigeons (*Columba livia domestica*).
+> **Species afflicted by pathogenic circoviruses**: left to right: anseriforme birds (ducks & geese), pigs (family *Sulidae*), canids (family *Canidae*), domestic pigeons (*Columba livia domestica*).
 
 ### **Data quick links**
 
