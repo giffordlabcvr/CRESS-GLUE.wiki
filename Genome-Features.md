@@ -4,12 +4,6 @@
 -   **Shape**: These viruses are **non-enveloped** with an **icosahedral capsid**, a structural hallmark of the group.
 -   **DNA Type**: They possess a **single-stranded, circular DNA** genome. Replication is carried out via a **rolling-circle mechanism**, initiated by the viral **Replicase (Rep)** protein.
 
-### Genome Features
-
--   **Whole Genome**: The complete genome of CRESS-DNA viruses consists of coding and non-coding regions:
-    -   **Flanking Regions**: These include **5'** and **3' genomic flanks**, untranslated sequences that flank the coding regions of the genome.
-    -   **Nonanucleotide Motif**: A highly conserved **nonanucleotide sequence** plays a critical role in initiating the rolling-circle replication process.
-
 ### Protein-Coding Genes
 
 -   **Replicase Protein (Rep)**: The **Rep protein** is central to the replication of CRESS-DNA viruses. It contains essential domains such as an **endonuclease**, **oligomerization**, and **ATPase domain** that enable the virus to replicate its genome through the rolling-circle mechanism.
@@ -23,6 +17,8 @@
 ### Non-Coding Regions
 
 -   **Intergenic Regions**: CRESS-DNA viruses contain **intergenic regions** that separate coding regions and do not code for proteins. These regions may serve regulatory roles in the replication and expression of viral genes.
+-   **Flanking Regions**: These include **5'** and **3' genomic flanks**, untranslated sequences that flank the coding regions of the genome
+-   **Nonanucleotide Motif**: A highly conserved **nonanucleotide sequence** plays a critical role in initiating the rolling-circle replication process.
 
 ### Replication and Capsid Diversity
 
