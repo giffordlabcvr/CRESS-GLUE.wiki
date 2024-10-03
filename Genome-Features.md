@@ -2,6 +2,7 @@
 
 -   **Genome Length**: CRESS-DNA (Circular Rep-encoding Single-Stranded DNA) viruses have **small genomes**, typically ranging from **1800 to 2000 nucleotides**.
 -   **DNA Type**: They possess a **single-stranded, circular DNA** genome. Replication is carried out via a **rolling-circle mechanism**, initiated by the viral **Replicase (Rep)** protein.
+-   **G+C Content**: Moderate nucleotide compositional bias - the guanine+cytosine (G+C) content of CRESS-DNA viruses typically ranges from **48.4% to 53.1%**.
 
 ### Protein-Coding Genes
 
@@ -24,7 +25,5 @@
 -   **Rolling-Circle Replication**: A defining feature of CRESS-DNA viruses is their use of **rolling-circle replication**, which allows the virus to efficiently replicate its circular genome. This process is initiated and sustained by the **Rep** protein.
 -   **Capsid Protein Diversity**: The capsid proteins in CRESS-DNA viruses are notably diverse. The **structural diversity** of these proteins suggests multiple instances of **horizontal gene transfer**, likely from RNA viruses. Despite this diversity, many CRESS-DNA capsid proteins share the common structural feature of a **jelly-roll fold**.
 
-### Evolutionary Insights
 
--   **G+C Content**: The guanine+cytosine (G+C) content of CRESS-DNA viruses typically ranges from **48.4% to 53.1%**, indicating moderate nucleotide compositional bias.
  
