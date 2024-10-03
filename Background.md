@@ -1,6 +1,6 @@
 ### **CRESS DNA virus project overview**
 
-
+CRESS (eukaryotic circular rep-encoding single-stranded) DNA viruses are a group of circular single-stranded DNA viruses with genome sizes ranging from 1.7 kb to 3 kb and containing only 2–6 protein-encoding genes.
 
 ![Species with endogenous circoviruses](./images/circovirus-header.jpg)
 
