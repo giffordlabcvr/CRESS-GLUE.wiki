@@ -8,14 +8,3 @@ CRESS DNA viruses are **non-enveloped** with an **icosahedral capsid**. They hav
 
 > **Species afflicted by pathogenic circoviruses**: left to right: anseriforme birds (ducks & geese), pigs (family *Sulidae*), canids (family *Canidae*), domestic pigeons (*Columba livia domestica*).
 
-### **Data quick links**
-
-* * * * *
-
-1.  Rep [polypeptide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-rep.faa)
-2.  Rep [nucleotide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-rep.fna)
-3.  Cap [polypeptide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-cap.faa)
-4.  Cap [nucleotide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-cap.fna)
-
-
-* * * * *
