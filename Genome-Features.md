@@ -25,8 +25,7 @@
 -   **Rolling-Circle Replication**: A defining feature of CRESS-DNA viruses is their use of **rolling-circle replication**, which allows the virus to efficiently replicate its circular genome. This process is initiated and sustained by the **Rep** protein.
 -   **Capsid Protein Diversity**: The capsid proteins in CRESS-DNA viruses are notably diverse. The **structural diversity** of these proteins suggests multiple instances of **horizontal gene transfer**, likely from RNA viruses. Despite this diversity, many CRESS-DNA capsid proteins share the common structural feature of a **jelly-roll fold**.
 
-### Evolutionary Insights and Host Range
+### Evolutionary Insights
 
 -   **G+C Content**: The guanine+cytosine (G+C) content of CRESS-DNA viruses typically ranges from **48.4% to 53.1%**, indicating moderate nucleotide compositional bias.
--   **Host Range**: CRESS-DNA viruses have a broad host range, infecting **animals, plants, fungi, diatoms**, and other eukaryotes. Their ability to infect diverse hosts demonstrates their evolutionary flexibility.
--   **Endogenous Viral Elements (EVEs)**: Genomic fragments of CRESS-DNA viruses have been found integrated into the genomes of their hosts, known as **EVEs**. These integrations are remnants of ancient viral infections and provide clues about the long-term co-evolution of CRESS-DNA viruses with their hosts.
+ 
