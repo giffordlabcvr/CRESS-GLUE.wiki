@@ -1,7 +1,6 @@
 ### Genome Structure and Size
 
 -   **Genome Length**: CRESS-DNA (Circular Rep-encoding Single-Stranded DNA) viruses have **small genomes**, typically ranging from **1800 to 2000 nucleotides**.
--   **Shape**: These viruses are **non-enveloped** with an **icosahedral capsid**, a structural hallmark of the group.
 -   **DNA Type**: They possess a **single-stranded, circular DNA** genome. Replication is carried out via a **rolling-circle mechanism**, initiated by the viral **Replicase (Rep)** protein.
 
 ### Protein-Coding Genes
