@@ -20,6 +20,18 @@ This **CRESS-GLUE**  project can be extended with additional layers, including *
 
 5.  **Efficient and Reproducible Data Management**: CRESS-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
+### Getting Started
+
+To begin using CRESS-GLUE for comparative genomic analysis, follow these steps:
+
+1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Parvovirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
+
+2. **Download and Build/Import the Core Project**: Once GLUE is installed, download and build/import the CRESS-GLUE core project, which contains the essential parvovirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
+
+3. **Optionally Build/Import Family Extensions**: Expanded sets of taxa representing specific CRESS DNA families can be imported.
+
+4. **Build additional project layers**: CRESS-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the CRESS-GLUE-EVE extension integrates endogenous viral element (EVE) sequences derived from CRESS DNA viruses.
+
 
 
 
