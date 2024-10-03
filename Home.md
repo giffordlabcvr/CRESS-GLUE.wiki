@@ -6,6 +6,9 @@ CRESS-GLUE is a specialized resource designed to support the comparative genomic
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, CRESS-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
+This **CRESS-GLUE**  project can be extended with additional layers, openly available via GitHub, including:
+
+  - **[CRESS-GLUE-EVE](https://github.com/giffordlabcvr/CRESS-GLUE-EVE)**: extends CRESS-GLUE through the incorporation of CRESS DNA virus-derived **endogenous viral elements (EVEs)**.
 
 ### Key Features
 
