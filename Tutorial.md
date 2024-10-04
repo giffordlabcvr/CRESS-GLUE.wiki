@@ -1,5 +1,7 @@
 ### **Using CRESS-GLUE - an example-driven tutorial**
 
+* * * * *
+
 This tutorial focuses on [**beak and feather disease virus**](https://en.wikipedia.org/wiki/Psittacine_beak_and_feather_disease) and comprises the following steps:
 
 1.  **Downloading** selected virus sequences from GenBank.
