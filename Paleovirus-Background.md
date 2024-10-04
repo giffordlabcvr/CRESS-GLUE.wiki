@@ -1,8 +1,4 @@
-### **Endogenous CRESS virus (ECV) data**
-
-* * * * *
-
-These web pages provide a description of CRESS-GLUE-EVE, an extension to CRESS-GLUE that extends CRESS-GLUE through the inclusion of CRESS DNA virus-derived endogenous viral elements (EVEs).
+CRESS-GLUE-EVE, an extension to CRESS-GLUE extends CRESS-GLUE through the inclusion of CRESS DNA virus-derived endogenous viral elements (EVEs).
 
 ![Species with endogenous CRESS DNA viruses](./images/ecv-header.jpg)
 
