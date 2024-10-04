@@ -82,3 +82,5 @@ CRESS-GLUE can promote collaboration among researchers by providing a platform f
 #### 7\. **Support for Metagenomics**
 
 As metagenomic studies increasingly identify CRESS DNA viruses in various environments, CRESS-GLUE can facilitate the analysis of viral sequences from complex samples. By providing tools for comparing environmental CRESS viral genomes with known reference sequences, researchers can better understand the diversity and ecological roles of these viruses in natural settings.
+
+* * * * *
