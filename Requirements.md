@@ -1,3 +1,7 @@
+### Overview
+
+* * * * *
+
 **GLUE** can be installed **Natively** (i.e. running directly on your system) or in a **[Docker](https://www.docker.com/)** container. 
 
 ### Native Install
