@@ -12,7 +12,7 @@ In GLUE, an *alignment tree* is used to organize and relate virus sequences base
 
 A core rule in the GLUE framework, called the *alignment tree invariant* ensures the tree remains logically consistent. This rule states that if an Alignment object (representing a clade) is a descendant of another, the *ReferenceSequence* (which constrains the Alignment) must also belong to the parent clade. In this way, every parent clade contains at least one representative sequence from its descendant clades.
 
-#### Key Concepts
+### Key Concepts
 
 1.  **Alignment Objects and Clades**:
 
