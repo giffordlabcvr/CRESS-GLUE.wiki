@@ -49,7 +49,9 @@ Recent advances in metagenomics have allowed for the discovery of previously unc
 
 ### CRESS-GLUE and Comparative Genomics
 
-Here are several ways that CRESS-GLUE can enhance comparative genomic studies:
+* * * * *
+
+There are several ways that CRESS-GLUE can enhance comparative genomic studies:
 
 #### 1\. **Standardized Feature Definitions**
 
