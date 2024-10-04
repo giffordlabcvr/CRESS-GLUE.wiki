@@ -1,22 +1,36 @@
-### Using CRESS-GLUE - an example-driven tutorial
+### Using CRESS-GLUE - An Example-Driven Tutorial
 
 * * * * *
 
-This tutorial focuses on [**beak and feather disease virus**](https://en.wikipedia.org/wiki/Psittacine_beak_and_feather_disease) and comprises the following steps:
+This tutorial introduces you to **CRESS-GLUE**, a powerful tool built on the **GLUE** software framework. CRESS-GLUE is specifically designed for analyzing circular replication-associated single-stranded (CRESS) DNA viruses, such as **beak and feather disease virus (BFDV)**. Through this hands-on, example-driven guide, you will learn how to:
 
-1.  **Downloading** selected virus sequences from GenBank.
-2.  **Linking** virus sequences with other data and **extracting** isolate data from GenBank files.
-3.  **Filtering** sequence data to obtain a valid analysis set.
-4.  **Defining virus reference sequences** and associating them with annotations.
-5.  **Standardising sequence orientation** and **constructing in-frame alignments**.
-6.  **Mapping feature coverage** of sequence members within an alignment.
-7.  **Examining genetic variation** in protein-coding genes.
-8.  **Reconstructing phylogenetic trees**: bootstrapped, rooted, and annotated.
-9.  Using GLUE projects as a basis for **collaborative research and resource development**.
+1.  **Download** viral sequences from GenBank.
+2.  **Link** sequence data to other biological information.
+3.  **Filter** and prepare a valid dataset for analysis.
+4.  **Define reference sequences** and **annotate genome features**.
+5.  **Construct sequence alignments** and **examine genetic variation**.
+6.  **Build phylogenetic trees** to explore evolutionary relationships.
+7.  **Collaborate** using GLUE projects as shared resources.
 
-If you haven't decided yet whether or not you want to use GLUE, you may find it useful to browse through this tutorial - it should provide some insight into what GLUE offers and the kind of things that can be done with GLUE projects.
+The focus of this tutorial is on **BFDV**, a pathogenic virus affecting parrots and cockatoos. BFDV has a small genome but is highly diverse, making it an excellent example for demonstrating the flexibility and power of CRESS-GLUE in managing, analyzing, and interpreting viral genome data.
 
-If you've already committed to using GLUE, you may find it useful to also explore the [**GLUE example project**](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) when following this tutorial.
+Whether you're new to GLUE or just starting with CRESS-GLUE, this tutorial will walk you through essential tasks step by step, helping you understand both the **data management** and **bioinformatics** aspects of the system. You'll see how to automate repetitive tasks, standardize genomic data, and leverage pre-built GLUE modules for complex analyses.
+
+
+
+### What is Beak and Feather Disease Virus (BFDV)?
+
+* * * * *
+
+**Beak and feather disease virus (BFDV)**, part of the **Circovirus** genus, is a major threat to parrots and cockatoos worldwide. BFDV causes **Psittacine Beak and Feather Disease (PBFD)**, which can lead to feather loss, beak deformities, and often death in affected birds. This virus is a member of the **CRESS-DNA viruses**, a group with small, circular genomes that rely on host machinery for replication.
+
+Studying BFDV is critical for conservation efforts, and genomic tools like CRESS-GLUE offer researchers the ability to better understand its genetic diversity, evolution, and spread. In this tutorial, we'll use **CRESS-GLUE** to:
+
+-   **Explore BFDV genome diversity** across different hosts and geographic regions.
+-   **Analyze genetic variation** in viral genes to understand how the virus evolves.
+-   **Build phylogenetic trees** to trace evolutionary relationships and identify potential transmission pathways.
+
+If you're unsure whether GLUE is right for your research, this tutorial will give you a taste of the capabilities it offers for handling viral genomes. If you've already committed to using GLUE, you can follow along using the **[GLUE Example Project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)** to experiment as you go.
 
 
 
