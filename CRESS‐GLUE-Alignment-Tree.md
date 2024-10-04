@@ -6,6 +6,8 @@ Multiple sequence alignment constructed in this study are linked together using 
 
 ### **Data quick links**
 
+* * * * *
+
 1.  Rep [polypeptide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-rep.faa)
 2.  Rep [nucleotide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-rep.fna)
 3.  Cap [polypeptide sequences](https://github.com/giffordlabcvr/CRESS-GLUE/blob/master/export/circo-cap.faa)
