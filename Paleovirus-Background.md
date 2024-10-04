@@ -37,6 +37,4 @@ In addition, when new CRESS DNA virus species are identified, inclusion of EVEs 
 ECVs are not only useful genetic markers, several lines of evidence indicate they may have, or have had, functional roles as host alleles. The prevalence of multicopy ECV lineages in some species suggests that germline incorporation of CRESS DNA virus sequences might have influenced the evolution of host genomes in important ways.
 
 
-
-
-
+* * * * *
