@@ -36,7 +36,7 @@
 
 ## Usage
 
-1. **[[Usage Overview]]**
+1. **[[Tutorial]]**
 
 
 ## Reference
