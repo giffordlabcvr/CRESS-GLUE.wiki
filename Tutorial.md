@@ -22,7 +22,7 @@ Whether you're new to GLUE or just starting with CRESS-GLUE, this tutorial will 
 
 * * * * *
 
-**Beak and feather disease virus (BFDV)**, part of the **Circovirus** genus, is a major threat to parrots and cockatoos worldwide. BFDV causes **Psittacine Beak and Feather Disease (PBFD)**, which can lead to feather loss, beak deformities, and often death in affected birds. This virus is a member of the **CRESS-DNA viruses**, a group with small, circular genomes that rely on host machinery for replication.
+**Beak and feather disease virus (BFDV)**, a member of the **Circovirus** genus, is a major threat to parrots and cockatoos worldwide. BFDV causes **Psittacine Beak and Feather Disease (PBFD)**, which can lead to feather loss, beak deformities, and often death in affected birds. 
 
 ![Parrots](./images/parrots-header.jpg)
 
@@ -35,14 +35,6 @@ Studying BFDV is critical for conservation efforts, and genomic tools like CRESS
 -   **Build phylogenetic trees** to trace evolutionary relationships and identify potential transmission pathways.
 
 If you're unsure whether GLUE is right for your research, this tutorial will give you a taste of the capabilities it offers for handling viral genomes. If you've already committed to using GLUE, you can follow along using the **[GLUE Example Project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject)** to experiment as you go.
-
-
-
-### Background - beak and feather disease virus, a pathogenic circovirus
-
-* * * * *
-
-
 
 
 ### **1\. Downloading all available BFDV sequences from GenBank**
