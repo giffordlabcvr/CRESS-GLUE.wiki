@@ -26,3 +26,4 @@ GLUE stores information in the form of **objects**. Each object can contain fiel
 
 Through these object types, GLUE offers a structured way to manage virus sequence data, making it easier for users to perform complex genomic analyses.
 
+* * * * *
