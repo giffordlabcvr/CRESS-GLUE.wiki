@@ -295,6 +295,8 @@ _.each(features, function(feature) {
 
 ### Encapsulating JavaScript programs as modules
 
+* * * * *
+
 As we have seen, the [run script](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands/command/run_script) command can be used to run JavaScript programs directly from a file. The [ecmaFunctionInvoker](http://glue-tools.cvr.gla.ac.uk/#/moduleReference/moduleType/ecmaFunctionInvoker) module type provides an additional mechanism for running JavaScript programs, encapsulated as [GLUE modules](http://glue-tools.cvr.gla.ac.uk/#/modules). This has several benefits:
 
 -   The JavaScript program is stored in the database, so the project does not rely on the file system in order to run it.
