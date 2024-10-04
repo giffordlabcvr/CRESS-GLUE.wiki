@@ -39,7 +39,7 @@ To begin using CRESS-GLUE for comparative genomic analysis, follow these steps:
 4. **Build additional project layers**: CRESS-GLUE can be extended with additional project layers, which contain specific datasets and analysis tools. For example, the CRESS-GLUE-EVE extension integrates endogenous viral element (EVE) sequences derived from CRESS DNA viruses.
 
 
-
+* * * * *
 
 
 
