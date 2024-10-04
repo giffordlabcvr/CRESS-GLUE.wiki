@@ -73,6 +73,8 @@ OK
 
 ### Invoking GLUE commands from JavaScript
 
+* * * * *
+
 The `glue` object also provides functions for invoking GLUE commands. In your text editor, create a file within the `exampleProject` directory called `listProjects.js`, containing this code:
 
 ```
