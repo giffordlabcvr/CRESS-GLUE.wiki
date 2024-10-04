@@ -37,7 +37,7 @@ A custom table was defined to capture eHBV reference and consensus sequence-asso
 | *nearest_upstream_orf*      | VARCHAR   | Nearest upstream open reading frame (ORF)        |
 | *nearest_downstream_orf*    | VARCHAR   | Nearest downstream open reading frame (ORF)      |
 
-### Locus Data table
+### Fields included in `locus_data` Table 
 
 * * * * *
 
