@@ -1,6 +1,4 @@
-### **Using CRESS-GLUE - an example-driven tutorial**
-
-* * * * *
+## **Using CRESS-GLUE - an example-driven tutorial**
 
 This tutorial focuses on [**beak and feather disease virus**](https://en.wikipedia.org/wiki/Psittacine_beak_and_feather_disease) and comprises the following steps:
 
@@ -18,9 +16,10 @@ If you haven't decided yet whether or not you want to use GLUE, you may find it 
 
 If you've already committed to using GLUE, you may find it useful to also explore the [**GLUE example project**](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) when following this tutorial.
 
-### **Background - beak and feather disease virus, a pathogenic circovirus**
-
 * * * * *
+
+## **Background - beak and feather disease virus, a pathogenic circovirus**
+
 
 ![Parrots](./images/parrots-header.jpg)
 
