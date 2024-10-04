@@ -12,6 +12,8 @@ This **CRESS-GLUE**  project can be extended with additional layers, including *
 
 ### Key Features
 
+* * * * *
+
 1.  **Comprehensive Genomic Database**: CRESS-GLUE integrates a curated collection of CRESS DNA virus genome sequences from various species, providing a robust foundation for comparative genomics research.
 
 2.  **GLUE Framework Integration**: Built on the GLUE software framework, CRESS-GLUE offers an extensible platform for efficient, standardized, and reproducible computational genomic analysis of CRESS DNA viruses. The GLUE framework links sequences with complex metadata, allowing for rich, context-driven queries and analyses. It supports customizable genomic analyses tailored to specific research questions, allowing flexibility in research design.
@@ -23,6 +25,8 @@ This **CRESS-GLUE**  project can be extended with additional layers, including *
 5.  **Efficient and Reproducible Data Management**: CRESS-GLUE enhances efficiency through the reuse of high-value data items, such as multiple sequence alignments, while ensuring reproducibility by providing a platform for sharing standardized analyses.
 
 ### Getting Started
+
+* * * * *
 
 To begin using CRESS-GLUE for comparative genomic analysis, follow these steps:
 
