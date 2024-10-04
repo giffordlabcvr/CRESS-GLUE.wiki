@@ -1,5 +1,7 @@
 ### Overview
 
+* * * * *
+
 **CRESS-GLUE-EVE** extends CRESS-GLUE's schema with custom tables for capturing EVE-specific data.
 
 Schema extensions are defined in [this project build file](https://github.com/giffordlabcvr/Hepadnaviridae-GLUE-EVE/blob/main/glue/build/eve/ehbvSchemaExtensions.glue).
@@ -14,6 +16,8 @@ Both these custom tables are linked to the main `sequence` table via the 'sequen
 
 ### Extensions to `sequence` Table
 
+* * * * *
+
 The `sequence` table of GLUE's core schema was extended to include the following additional fields:
 
 | Parameter            | Type      | Definition                                      |
@@ -22,6 +26,8 @@ The `sequence` table of GLUE's core schema was extended to include the following
 | *locus_data*         | LINK      | Link to the locus_data table containing eHBV locus-specific information               |
 
 ### Fields included in `refcon_data` Table 
+
+* * * * *
 
 A custom table was defined to capture eHBV reference and consensus sequence-associated information, as follows:
 
