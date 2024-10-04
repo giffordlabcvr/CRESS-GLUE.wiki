@@ -1,3 +1,7 @@
+### Overview
+
+* * * * *
+
 The **GLUE scripting layer** allows you to add custom logic to your GLUE projects in the form of JavaScript programs. These programs run within the GLUE engine. They may run GLUE commands in the context of other computations. They can also be encapsulated within modules, allowing your custom logic to be invoked from other parts of the project. The main uses of the scripting layer are:
 
 -   To execute a step in your project build. Using the scripting layer here means the build can use more complex, dynamic logic.
@@ -14,6 +18,8 @@ The **GLUE scripting layer** allows you to add custom logic to your GLUE project
 
 ### JavaScript background
 
+* * * * *
+
 JavaScript is a high-level, dynamic, general-purpose interpreted programming language. It is widely used, within web browsers, for server-side development and elsewhere. Consequently, there are plenty of books and online resources for learning JavaScript, and these provide the best way to learn JavaScript. Some options are:
 
 -   [JavaScript: The Good Parts by Douglas Crockford](http://shop.oreilly.com/product/9780596517748.do), a consise but in-depth review of the core language elements from a programmer's perspective.
@@ -24,6 +30,8 @@ The version of JavaScript which is available for use within the GLUE scripting l
 Contrary to what you might expect, the GLUE engine is not written in JavaScript; it is actually written in Java, which is a different language altogether. JavaScript programs within GLUE projects interact with the GLUE engine purely via the [GLUE command layer](http://glue-tools.cvr.gla.ac.uk/#/commandLayer).
 
 ### Your first JavaScript program: logging to the console
+
+* * * * *
 
 We will create some JavaScript programs and run them within GLUE. Please ensure you have the GLUE [example project](http://glue-tools.cvr.gla.ac.uk/#/exampleProject) in place, as some of the examples rely on this. For your first JavaScript program, use a text editor to create a file within the `exampleProject` directory called `helloWorld.js`. Paste the following code into the file, and save it:
 
