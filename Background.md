@@ -1,5 +1,7 @@
 ### Overview
 
+* * * * *
+
 CRESS (circular rep-encoding single-stranded) DNA viruses are a group of small DNA viruses with genome sizes ranging from 1.7 kb to 3 kb and containing only 2–6 protein-encoding genes. They possess a single-stranded, circular DNA genome. Replication is carried out via a rolling-circle mechanism, initiated by the viral Replicase (Rep) protein.
 
 CRESS DNA viruses are **non-enveloped** with an **icosahedral capsid**. They have a broad host range, infecting **animals, plants, fungi, diatoms**, and other eukaryotes.
@@ -15,6 +17,8 @@ CRESS DNA viruses encompass a diverse array of circular single-stranded DNA viru
 Additionally, certain **human-associated CRESS DNA viruses**, such as torque teno virus (TTV), have been detected in human populations, although their role in human disease remains uncertain and is an area of ongoing research. Recent environmental studies have identified various CRESS DNA viruses in ecological settings, suggesting a vast, largely unexplored diversity within this group that may impact microbial communities and ecosystem health. Overall, CRESS DNA viruses present notable challenges in agriculture, animal health, and potentially human health, necessitating continued research and surveillance efforts to mitigate their impacts.
 
 ### Comparative Genomics & CRESS DNA Viruses
+
+* * * * * 
 
 Comparative genomics is a powerful approach for studying CRESS DNA viruses, enabling researchers to analyze the genetic diversity, evolutionary relationships, and functional characteristics of these viruses across different species and environments. Here's an overview of how comparative genomics can be applied to CRESS DNA virus research:
 
