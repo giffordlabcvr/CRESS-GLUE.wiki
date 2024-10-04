@@ -9,3 +9,5 @@ The **second component** is a composite of two distinct subcomponents separated 
 Where an ECV sequence is thought to have been duplicated within the germline following it's initial incorporation (e.g. via segmental duplication or transposition) we have appended an additional 'duplicate id' to the numeric ID, separated by a period. Please note that we have not yet resolved the orthologous relationships among sets of eHBV sequences belonging to multicopy ECV lineages. We have therefore assigned unique duplicate IDs to each sequence within these lineages.
 
 The **third component** of the ID defines the set of host species in which the ortholog occurs, or did occur prior to being deleted.
+
+* * * * *
