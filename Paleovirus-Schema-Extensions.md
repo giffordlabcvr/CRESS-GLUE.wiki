@@ -61,3 +61,5 @@ A custom table was defined to capture eHBV locus-associated information, as foll
 | *host_order*               | VARCHAR   | Taxonomic order of the host                     |
 | *host_family*              | VARCHAR   | Taxonomic family of the host                    |
 | *host_genus*               | VARCHAR   | Taxonomic genus of the host                     |
+
+* * * * *
