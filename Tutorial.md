@@ -24,6 +24,10 @@ Whether you're new to GLUE or just starting with CRESS-GLUE, this tutorial will 
 
 **Beak and feather disease virus (BFDV)**, part of the **Circovirus** genus, is a major threat to parrots and cockatoos worldwide. BFDV causes **Psittacine Beak and Feather Disease (PBFD)**, which can lead to feather loss, beak deformities, and often death in affected birds. This virus is a member of the **CRESS-DNA viruses**, a group with small, circular genomes that rely on host machinery for replication.
 
+![Parrots](./images/parrots-header.jpg)
+
+> Left to right: the African Grey (*Psittacus erithacus*); blue-and-yellow macaw (*Ara ararauna*); scarlet macaw (*Ara macao*); budgerigar (*Melopsittacus undulatus*).
+
 Studying BFDV is critical for conservation efforts, and genomic tools like CRESS-GLUE offer researchers the ability to better understand its genetic diversity, evolution, and spread. In this tutorial, we'll use **CRESS-GLUE** to:
 
 -   **Explore BFDV genome diversity** across different hosts and geographic regions.
@@ -38,17 +42,8 @@ If you're unsure whether GLUE is right for your research, this tutorial will giv
 
 * * * * *
 
-![Parrots](./images/parrots-header.jpg)
 
-> Left to right: the African Grey (*Psittacus erithacus*); blue-and-yellow macaw (*Ara ararauna*); scarlet macaw (*Ara macao*); budgerigar (*Melopsittacus undulatus*).
 
-**[Psittacine birds](https://en.wikipedia.org/wiki/Parrot)** (parrots and cockatoos) are among the most beautiful and remarkable creatures on the planet.
-
-Unfortunately, many of these wonderful species are presently endangered, and conservation efforts have been hampered by the emergence of [**psittacine beak and feather disease (PBFD)**](https://www.sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/psittacine-beak-and-feather-disease). PBFD is caused by a [**circovirus**](https://viralzone.expasy.org/118) (genus *Circovirus*) called **beak and feather disease virus (BFDV)**.
-
-Circovirus genomes encode two major proteins: **replication-associated protein** ([Rep](https://www.uniprot.org/uniprot/Q8BB16)) and **capsid** (Cap), responsible for genome replication and particle formation respectively. Transcription is bidirectional with the *rep* gene being encoded in the forward sense, and the *cap* gene being encoded in the complementary sense.
-
-Genomic approaches have great potential to help control the spread of BFDV. In this tutorial we will use the **CRESS-GLUE** project to **(i)** investigate BFDV distribution diversity and evolution, and **(ii)** establish a sequence-based resource for BFDV.
 
 ### **1\. Downloading all available BFDV sequences from GenBank**
 
