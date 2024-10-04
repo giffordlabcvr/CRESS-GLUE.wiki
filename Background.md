@@ -69,18 +69,14 @@ The availability of curated reference sequences for all CRESS virus species with
 
 CRESS-GLUE can incorporate tools and workflows specifically designed for comparative genomic analysis, allowing users to perform tasks such as sequence alignment, variant calling, and phylogenetic tree construction within the same framework. By offering integrated bioinformatics tools, CRESS-GLUE simplifies the analysis process and makes it accessible to researchers with varying levels of computational expertise.
 
-#### 5\. **Data Visualization**
-
-CRESS-GLUE can provide visualization tools to help researchers interpret genomic data, including comparative genomic maps, phylogenetic trees, and sequence feature distributions. Effective data visualization aids in identifying patterns, trends, and outliers in the genomic data, facilitating deeper insights into the evolutionary dynamics of CRESS DNA viruses.
-
-#### 6\. **User-Driven Customization**
+#### 5\. **User-Driven Customization**
 
 The flexible nature of CRESS-GLUE allows researchers to customize analyses based on specific research questions or hypotheses. Users can adapt the framework to include additional data layers, such as environmental or clinical metadata, enabling more comprehensive analyses that incorporate ecological and epidemiological contexts.
 
-#### 7\. **Collaboration and Data Sharing**
+#### 6\. **Collaboration and Data Sharing**
 
 CRESS-GLUE can promote collaboration among researchers by providing a platform for sharing datasets, methodologies, and findings related to CRESS DNA viruses. By fostering a collaborative environment, the project can facilitate the aggregation of knowledge and resources, leading to more impactful and coordinated research efforts in comparative genomics.
 
-#### 8\. **Support for Metagenomics**
+#### 7\. **Support for Metagenomics**
 
 As metagenomic studies increasingly identify CRESS DNA viruses in various environments, CRESS-GLUE can facilitate the analysis of viral sequences from complex samples. By providing tools for comparing environmental CRESS viral genomes with known reference sequences, researchers can better understand the diversity and ecological roles of these viruses in natural settings.
