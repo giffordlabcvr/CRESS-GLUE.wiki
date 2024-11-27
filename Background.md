@@ -46,10 +46,10 @@ The insights gained from comparative genomics can inform vaccine development and
 
 Recent advances in metagenomics have allowed for the discovery of previously uncharacterized CRESS DNA viruses in environmental samples, such as soil and water. Comparative genomics can be applied to analyze these environmental viral genomes, revealing their diversity and potential ecological roles. This research can help expand our understanding of viral ecology and the impact of CRESS DNA viruses on microbial communities and ecosystems.
 
+* * * * *
+
 
 ## CRESS-GLUE and Comparative Genomics
-
-* * * * *
 
 There are several ways that CRESS-GLUE can enhance comparative genomic studies:
 
