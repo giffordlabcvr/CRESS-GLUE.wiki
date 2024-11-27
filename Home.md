@@ -1,6 +1,6 @@
-Welcome to the **CRESS-GLUE** User Guide!
-
 ## Project Overview
+
+Welcome to the **CRESS-GLUE** User Guide!
 
 CRESS-GLUE is a specialized resource designed to support the comparative genomic analysis of circular Rep-encoding single-stranded DNA (CRESS DNA) viruses (phylum Cressdnaviricota), developed using the **[GLUE software framework](https://github.com/giffordlabcvr/gluetools)**.
 
