@@ -6,11 +6,7 @@ CRESS-DNA (Circular Rep-encoding Single-Stranded DNA) viruses have **small genom
 
 -   **Replicase Protein (Rep)**: The **Rep protein** is central to the replication of CRESS-DNA viruses. It contains essential domains such as an **endonuclease**, **oligomerization**, and **ATPase domain** that enable the virus to replicate its genome through the rolling-circle mechanism.
 -   **Capsid Protein (Cap)**: The **capsid protein** encapsulates the viral genome and is known to be structurally diverse among CRESS-DNA viruses. This diversity suggests that capsid proteins have been **acquired from RNA viruses** over evolutionary time. Importantly, the capsid proteins often feature a **jelly-roll fold**, a structural motif common to many viruses.
-
-### Additional Features
-
 -   **Hypothetical Proteins**: In addition to the well-characterized **Rep** and **Cap** proteins, CRESS-DNA viruses sometimes encode **hypothetical proteins** with as-yet-unknown functions. These proteins may play roles in viral replication, host interactions, or viral packaging, although their exact functions remain to be elucidated.
-    -   Some viruses may encode additional proteins such as **ORFs** (Open Reading Frames), which are thought to contribute to the viral lifecycle in specialized ways.
 
 ### Non-Coding Regions
 
