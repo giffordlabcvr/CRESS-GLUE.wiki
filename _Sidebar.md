@@ -14,16 +14,13 @@
 1. **[Overview](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Schema-Extensions)**
 3. **[[Core Project Data]]**
+4. **[[Tutorial]]**
 
 ## Paleovirus Project
 
 1. **[Background](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Paleovirus-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Paleovirus-Schema-Extensions)** 
 3. **[[EVE Project Data]]**
-
-## Usage
-
-1. **[[Tutorial]]**
 
 
 * * * * *
