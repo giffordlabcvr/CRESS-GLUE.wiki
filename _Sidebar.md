@@ -18,10 +18,7 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/Core-Project-Schema-Extensions)**
-3. **[[Genome Features]]**
-4. **[[Sequence Data]]**
-5. **[Alignments](https://github.com/giffordlabcvr/CRESS-GLUE/wiki/CRESS%E2%80%90GLUE-Alignment-Tree)**
-6. **[[Phylogenies]]**
+3. **[[Core Project Data]]**
 
 ## Paleovirus Project
 
